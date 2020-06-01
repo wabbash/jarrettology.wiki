@@ -2,7 +2,7 @@
 All albums recorded live in concert except as indicated (**) <br>
 All albums released by ECM<ref name="ECM"> ECM Records [https://www.ecmrecords.com/artists/1435045745/keith-jarrett Keith Jarrett], accessed May 2020 </ref> (sometimes many years after they were performed / recorded). <br>
 To give an idea of Jarrett's piano solo musical evolution over the years this section is ordered by "recording date" rather than "release date".
-
+<small>
 {| class="wikitable sortable"
 |-
 !  |Recording date
@@ -172,4 +172,4 @@ To give an idea of Jarrett's piano solo musical evolution over the years this se
 | ''[[Munich 2016]]''
 | Philharmonie am Gasteig, Munich (Germany)
 |}
-
+<small/>
