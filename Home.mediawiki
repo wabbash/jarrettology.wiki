@@ -1,0 +1,176 @@
+Welcome to the jarrettology wiki!
+===Solo piano albums  ===
+All albums recorded live in concert except as indicated (**) <br>
+All albums released by ECM<ref name="ECM"> ECM Records [https://www.ecmrecords.com/artists/1435045745/keith-jarrett Keith Jarrett], accessed May 2020 </ref> (sometimes many years after they were performed / recorded). <br>
+To give an idea of Jarrett's piano solo musical evolution over the years this section is ordered by "recording date" rather than "release date".
+
+{| class="wikitable sortable"
+|-
+!  |Recording date
+!  |Release date
+!  |Album
+!  |Venue / Location
+
+|-
+| 1971, November 10
+| 1972, March
+| ''[[Facing You]]''
+| (**) Arne Bendiksen Studio, Oslo (Norway)
+|-
+| 1973, March 20
+| 1973, November
+| ''[[Solo Concerts: Bremen/Lausanne]]''
+| Salle de Spectacles d'Epalinges, Lausanne (Switzerland)
+|-
+| 1973, July 12
+| 1973, November
+| ''[[Solo Concerts: Bremen/Lausanne]]''
+| Kleiner Sendesaal, Bremen (Germany)
+
+|-
+| 1975, January 24
+| 1975, November
+| ''[[The Köln Concert]]''
+| Köln Opera, Cologne (Germany)
+|-
+| 1976, May
+| 1977, May
+| ''[[Staircase (album)|Staircase]]''
+| (**) Davout Studio, Paris (France)
+|-
+| 1976, November 5
+| 1978, January
+| ''[[Sun Bear Concerts]]''
+| Kaikan Hall, Kyoto (Japan)
+|-
+| 1976, November 8
+| 1978, January
+| ''[[Sun Bear Concerts]]''
+| Sankei Hall, Osaka (Japan)
+|-
+| 1976, November 12
+| 1978, January
+| ''[[Sun Bear Concerts]]''
+| Aichi Auditorium, Nagoya (Japan)
+|-
+| 1976, November 14
+| 1978, January
+| ''[[Sun Bear Concerts]]''
+| Nakano Sun Plaza, Tokyo (Japan)
+|-
+| 1976, November 18
+| 1978, January
+| ''[[Sun Bear Concerts]]''
+| Hokkaido Kosei Nenkin Hall, Sapporo (Japan)
+|-
+| 1979, November
+| 1981, May
+| ''[[Invocations/The Moth and the Flame | The Moth and the Flame]]''
+| (**) Tonstudio Bauer, Ludwigsburg (Germany)
+|-
+| 1980, March
+| 1980, September
+| ''[[G.I. Gurdjieff: Sacred Hymns]]''
+| (**) Tonstudio Bauer, Ludwigsburg (Germany)
+|-
+| 1981, May 28
+| 1982, September
+| ''[[Concerts (Keith Jarrett album)|Concerts]]''
+| Festspielhaus, Bregenz (Austria)
+|-
+| 1981, June 2
+| 1982, September
+| ''[[Concerts (Keith Jarrett album)|Concerts]]''
+|  Herkulessaal der Residenz, Munich (Germany)
+|-
+| 1987, April 11
+| 1988, October
+| ''[[Dark Intervals]]''
+| Suntory Hall, Tokyo (Japan)
+|-
+| 1988, October 17
+| 1990, April
+| ''[[Paris Concert (Keith Jarrett album)|Paris Concert]]''
+| Salle Pleyel, Paris (France)
+|-
+| 1991, July 13
+| 1992, September
+| ''[[Vienna Concert]]''
+| Vienna Staatsoper, Vienna (Austria)
+|-
+| 1995, February 13
+| 1997, May
+| ''[[La Scala (album)|La Scala]]''
+| Teatro alla Scala, Milano (Italy)
+|-
+| 1996, October 23
+| 2016, November
+| ''[[A Multitude of Angels]]''
+| Teatro Comunale, Modena (Italy)
+|-
+| 1996, October 25
+| 2016, November
+| ''[[A Multitude of Angels]]''
+| Teatro Comunale, Ferrara (Italy)
+|-
+| 1996, October 28
+| 2016, November
+| ''[[A Multitude of Angels]]''
+| Teatro Regio, Torino (Italy)
+|-
+| 1996,  October 30
+| 2016, November
+| ''[[A Multitude of Angels]]''
+| Teatro Carlo Felice, Genova (Italy)
+|-
+| 1998
+| 1999, October
+| ''[[The Melody at Night, with You]]''
+| (**) Cavelight Studio, New Jersey (USA)
+|-
+| 2002, October 27
+| 2005, May
+| ''[[Radiance (album)|Radiance]]''
+| Osaka Festival Hall, Osaka (Japan)
+|-
+| 2002, October 30
+| 2005, May
+| ''[[Radiance (album)|Radiance]]''
+| Metropolitan Festival Hall, Tokyo (Japan)
+|-
+| 2005, September 26
+| 2006, September
+| ''[[The Carnegie Hall Concert (Keith Jarrett album)|The Carnegie Hall Concert]]''
+| Isaac Stern Auditorium, Carnegie Hall, New York City (USA)
+|-
+| 2006, July 19
+| 2018, October
+| ''[[La Fenice (album)|La Fenice]]''
+| Gran Teatro La Fenice, Venezia (Italy)
+|-
+| 2008, November 26
+| 2009, October
+| ''[[Paris / London: Testament]]''
+| Salle Pleyel, Paris (France)
+|-
+| 2008, December 1
+| 2009, October
+| ''[[Paris / London: Testament]]''
+| Royal Festival Hall, London (UK)
+|-
+| 2011, April 9
+| 2011, November
+| ''[[Rio (Keith Jarrett album)|Rio]]''
+| Teatro Municipal, Rio de Janeiro (Brazil)
+|-
+| 2014, April-July
+| 2015, May
+| ''[[Creation (Keith Jarrett album)|Creation]]''
+| Live in Tokyo, Toronto, Paris, and Rome 
+|-
+| 2016, July 16
+| 2019, November
+| ''[[Munich 2016]]''
+| Philharmonie am Gasteig, Munich (Germany)
+|}
+
